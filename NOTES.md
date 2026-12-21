@@ -9,3 +9,6 @@ The agent command, response validation, completeness checks, bounded retries, th
 - Known misses: two gold real bugs with HTTP 500 (2026-08-17 SMS and 2026-09-16 expired token) are now classified, but as environment, because the fake model maps server errors to environment.
 - Rows 8 and 9 of 04-changes.md (pinned model, bounded retries) are challenge requirements, not fixes tied to a defect measured in section 2.
 - Tests: I did not commit unit tests. I checked the failure paths by hand, injecting timeouts, truncated answers, endless tool calls, and omitted failures.
+
+
+- Small change to check that the GitHub Actions workflow runs on pull requests.
